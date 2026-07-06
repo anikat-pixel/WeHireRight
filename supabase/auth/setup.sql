@@ -1,0 +1,26 @@
+-- =============================================================================
+-- WeHireRight – Auth Setup (run after schema.sql AND after creating Auth users)
+-- =============================================================================
+
+-- 1. Dashboard → Authentication → Providers → enable Email
+-- 2. Dashboard → Authentication → URL Configuration:
+--      Site URL:         http://localhost:5173
+--      Redirect URLs:    http://localhost:5173/**
+-- 3. Create users in Dashboard → Authentication → Users → Add user
+--
+-- Recommended accounts:
+--   founder@wehireright.com      / Founder123!
+--   crm@wehireright.com          / Crm12345!
+--   candrm@wehireright.com       / Candrm123!
+--   recruiter@wehireright.com    / Recruit123!
+--   freelancer@wehireright.com   / Free12345!
+--
+-- Optional user metadata at signup:
+--   {"full_name": "Jane Founder", "role": "founder"}
+
+-- Assign roles (uncomment one line at a time after creating each user):
+-- SELECT public.assign_user_role('founder@wehireright.com', 'founder', 'Jane Founder');
+-- SELECT public.assign_user_role('crm@wehireright.com', 'client_relationship_manager', 'Alex Morgan');
+-- SELECT public.assign_user_role('candrm@wehireright.com', 'candidate_relationship_manager', 'Sam Patel');
+-- SELECT public.assign_user_role('recruiter@wehireright.com', 'recruiter', 'Riley Johnson');
+-- SELECT public.assign_user_role('freelancer@wehireright.com', 'freelancer', 'Freya Chen');
